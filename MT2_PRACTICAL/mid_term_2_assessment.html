@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style_mt2_practical.css">
+</head>
+<body>
+    <div id="container">
+        <form id="form" method="post" action="#">
+            <h1 id="formhead">Student Registration Form</h1><br>
+
+            <label for="name">Name</label><br>
+            <input type="text" id="name" placeholder="Enter your name" required class="input"><br><br>
+
+            <label for="email">Email</label><br>
+            <input type="email" id="email" placeholder="Enter your email" required class="input"><br><br>
+
+            <label for="password">Name</label><br>
+            <input type="password" id="password" placeholder="Enter your password" required class="input"><br><br>
+
+            <label for="gender">Gender</label><br>
+            <input type="radio" id="male"><label for="male">Male</label>
+            <input type="radio" id="female"><label for="female">Female</label><br><br>
+
+            <label for="course">Course</label><br>
+            <select id="course" class="input">
+                <option selected>Select your course</option>
+                <option>B.tech</option>
+                <option>BCA</option>
+                <option>ELCE</option>
+            </select><br><br>
+
+            <input type="checkbox" id="agree" required><br>
+            <label for="agree">I agree to the terms and conditions</label><br>/<br>
+
+            <br><br>
+
+            <button type="submit" id="btn"><b>Register</b></button>
+        </form>
+    </div>
+</body>
+</html>
